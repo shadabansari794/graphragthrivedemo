@@ -1,0 +1,89 @@
+{
+  "meeting_id": "m008",
+  "date": "2025-02-11",
+  "title": "Summit Peak Capital × Lumen Insurance Group — appetite review (SEA growth equity)",
+  "participant_ids": [
+    "p-siti-rahman",
+    "p-olivia-ng"
+  ],
+  "scenario_tags": [
+    "appetite-change"
+  ],
+  "facts": [
+    {
+      "relation": "WORKS_AT",
+      "subject_id": "p-siti-rahman",
+      "subject_label": "Person",
+      "object_id": "firm-lumen",
+      "object_label": "Firm",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-02-11",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m008",
+      "extracted_at": "2025-02-11T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Siti Rahman works at Lumen Insurance Group"
+    },
+    {
+      "relation": "WORKS_AT",
+      "subject_id": "p-olivia-ng",
+      "subject_label": "Person",
+      "object_id": "firm-summit-peak",
+      "object_label": "Firm",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-02-11",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m008",
+      "extracted_at": "2025-02-11T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Olivia Ng works at Summit Peak Capital"
+    },
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-siti-rahman",
+      "subject_label": "Person",
+      "object_id": "m008",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-02-11",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m008",
+      "extracted_at": "2025-02-11T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Siti Rahman attended Summit Peak Capital × Lumen Insurance Group — appetite review (SEA growth equity)"
+    },
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-olivia-ng",
+      "subject_label": "Person",
+      "object_id": "m008",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-02-11",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m008",
+      "extracted_at": "2025-02-11T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Olivia Ng attended Summit Peak Capital × Lumen Insurance Group — appetite review (SEA growth equity)"
+    },
+    {
+      "relation": "HAS_APPETITE_FOR",
+      "subject_id": "firm-lumen",
+      "subject_label": "Firm",
+      "object_id": "strat-sea-growth-equity",
+      "object_label": "Strategy",
+      "stage": null,
+      "appetite": "high",
+      "valid_from": "2025-02-11",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m008",
+      "extracted_at": "2025-02-11T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Lumen Insurance Group appetite for SEA growth equity is high — SEA growth is our top thematic overweight"
+    }
+  ]
+}

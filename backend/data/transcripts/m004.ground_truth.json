@@ -1,0 +1,59 @@
+{
+  "meeting_id": "m004",
+  "date": "2025-01-21",
+  "title": "Storm Petrel Secondaries × Cedar Grove Endowment — appetite review (Secondaries)",
+  "participant_ids": [
+    "p-priya-nair",
+    "p-claire-dubois"
+  ],
+  "scenario_tags": [
+    "appetite-change"
+  ],
+  "facts": [
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-priya-nair",
+      "subject_label": "Person",
+      "object_id": "m004",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-01-21",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m004",
+      "extracted_at": "2025-01-21T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Priya Nair attended Storm Petrel Secondaries × Cedar Grove Endowment — appetite review (Secondaries)"
+    },
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-claire-dubois",
+      "subject_label": "Person",
+      "object_id": "m004",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-01-21",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m004",
+      "extracted_at": "2025-01-21T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Claire Dubois attended Storm Petrel Secondaries × Cedar Grove Endowment — appetite review (Secondaries)"
+    },
+    {
+      "relation": "HAS_APPETITE_FOR",
+      "subject_id": "firm-cedargrove",
+      "subject_label": "Firm",
+      "object_id": "strat-secondaries",
+      "object_label": "Strategy",
+      "stage": null,
+      "appetite": "low",
+      "valid_from": "2025-01-21",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m004",
+      "extracted_at": "2025-01-21T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Cedar Grove Endowment appetite for Secondaries is low — secondaries not a near-term priority"
+    }
+  ]
+}

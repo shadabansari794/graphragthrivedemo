@@ -1,0 +1,59 @@
+{
+  "meeting_id": "m030",
+  "date": "2025-06-17",
+  "title": "Jadewater Partners × Tancred Sovereign Wealth — appetite review (China buyout)",
+  "participant_ids": [
+    "p-mei-lin",
+    "p-lily-huang"
+  ],
+  "scenario_tags": [
+    "appetite-change"
+  ],
+  "facts": [
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-mei-lin",
+      "subject_label": "Person",
+      "object_id": "m030",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-06-17",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m030",
+      "extracted_at": "2025-06-17T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Mei Lin Tan attended Jadewater Partners × Tancred Sovereign Wealth — appetite review (China buyout)"
+    },
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-lily-huang",
+      "subject_label": "Person",
+      "object_id": "m030",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-06-17",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m030",
+      "extracted_at": "2025-06-17T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Lily Huang attended Jadewater Partners × Tancred Sovereign Wealth — appetite review (China buyout)"
+    },
+    {
+      "relation": "HAS_APPETITE_FOR",
+      "subject_id": "firm-tancred",
+      "subject_label": "Firm",
+      "object_id": "strat-china-buyout",
+      "object_label": "Strategy",
+      "stage": null,
+      "appetite": "low",
+      "valid_from": "2025-06-17",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m030",
+      "extracted_at": "2025-06-17T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Tancred Sovereign Wealth appetite for China buyout is low — cooling on China buyout amid policy uncertainty"
+    }
+  ]
+}

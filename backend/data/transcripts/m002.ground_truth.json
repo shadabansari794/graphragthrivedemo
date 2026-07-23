@@ -1,0 +1,89 @@
+{
+  "meeting_id": "m002",
+  "date": "2025-01-14",
+  "title": "Arclight Asia × Meridian Capital Partners — appetite review (Asia private credit)",
+  "participant_ids": [
+    "p-anita-rao",
+    "p-helen-zhou"
+  ],
+  "scenario_tags": [
+    "appetite-change"
+  ],
+  "facts": [
+    {
+      "relation": "WORKS_AT",
+      "subject_id": "p-anita-rao",
+      "subject_label": "Person",
+      "object_id": "firm-meridian",
+      "object_label": "Firm",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-01-14",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m002",
+      "extracted_at": "2025-01-14T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Anita Rao works at Meridian Capital Partners"
+    },
+    {
+      "relation": "WORKS_AT",
+      "subject_id": "p-helen-zhou",
+      "subject_label": "Person",
+      "object_id": "firm-arclight",
+      "object_label": "Firm",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-01-14",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m002",
+      "extracted_at": "2025-01-14T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Helen Zhou works at Arclight Asia"
+    },
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-anita-rao",
+      "subject_label": "Person",
+      "object_id": "m002",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-01-14",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m002",
+      "extracted_at": "2025-01-14T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Anita Rao attended Arclight Asia × Meridian Capital Partners — appetite review (Asia private credit)"
+    },
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-helen-zhou",
+      "subject_label": "Person",
+      "object_id": "m002",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-01-14",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m002",
+      "extracted_at": "2025-01-14T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Helen Zhou attended Arclight Asia × Meridian Capital Partners — appetite review (Asia private credit)"
+    },
+    {
+      "relation": "HAS_APPETITE_FOR",
+      "subject_id": "firm-meridian",
+      "subject_label": "Firm",
+      "object_id": "strat-asia-private-credit",
+      "object_label": "Strategy",
+      "stage": null,
+      "appetite": "high",
+      "valid_from": "2025-01-14",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m002",
+      "extracted_at": "2025-01-14T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Meridian Capital Partners appetite for Asia private credit is high — strong conviction, targeting new allocations"
+    }
+  ]
+}

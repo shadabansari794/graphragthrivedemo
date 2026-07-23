@@ -1,0 +1,92 @@
+{
+  "meeting_id": "m040",
+  "date": "2025-08-19",
+  "title": "Banyan Growth Capital × Kestrel Fund-of-Funds — Banyan SEA Growth Fund III (committed)",
+  "participant_ids": [
+    "p-laura-mensah",
+    "p-sanjay-gupta",
+    "p-raj-patel",
+    "p-nadia-hassan"
+  ],
+  "scenario_tags": [
+    "commitment-progression",
+    "stage-committed"
+  ],
+  "facts": [
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-laura-mensah",
+      "subject_label": "Person",
+      "object_id": "m040",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-08-19",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m040",
+      "extracted_at": "2025-08-19T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Laura Mensah attended Banyan Growth Capital × Kestrel Fund-of-Funds — Banyan SEA Growth Fund III (committed)"
+    },
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-sanjay-gupta",
+      "subject_label": "Person",
+      "object_id": "m040",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-08-19",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m040",
+      "extracted_at": "2025-08-19T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Sanjay Gupta attended Banyan Growth Capital × Kestrel Fund-of-Funds — Banyan SEA Growth Fund III (committed)"
+    },
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-raj-patel",
+      "subject_label": "Person",
+      "object_id": "m040",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-08-19",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m040",
+      "extracted_at": "2025-08-19T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Raj Patel attended Banyan Growth Capital × Kestrel Fund-of-Funds — Banyan SEA Growth Fund III (committed)"
+    },
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-nadia-hassan",
+      "subject_label": "Person",
+      "object_id": "m040",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-08-19",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m040",
+      "extracted_at": "2025-08-19T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Nadia Hassan attended Banyan Growth Capital × Kestrel Fund-of-Funds — Banyan SEA Growth Fund III (committed)"
+    },
+    {
+      "relation": "COMMITTED_TO",
+      "subject_id": "firm-kestrel",
+      "subject_label": "Firm",
+      "object_id": "fund-banyan-growth-iii",
+      "object_label": "Fund",
+      "stage": "committed",
+      "appetite": null,
+      "valid_from": "2025-08-19",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m040",
+      "extracted_at": "2025-08-19T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Kestrel Fund-of-Funds has committed to Banyan SEA Growth Fund III"
+    }
+  ]
+}

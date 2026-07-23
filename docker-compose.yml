@@ -1,0 +1,53 @@
+services:
+  neo4j:
+    image: neo4j:5
+    container_name: temporalmind-neo4j
+    ports:
+      - "7474:7474"   # HTTP browser
+      - "7687:7687"   # Bolt
+    environment:
+      NEO4J_AUTH: neo4j/temporalmind
+      NEO4J_PLUGINS: '["apoc"]'
+      NEO4J_dbms_security_procedures_unrestricted: apoc.*
+    volumes:
+      - neo4j_data:/data
+      - neo4j_logs:/logs
+    healthcheck:
+      test: ["CMD-SHELL", "cypher-shell -u neo4j -p temporalmind 'RETURN 1' || exit 1"]
+      interval: 10s
+      timeout: 10s
+      retries: 10
+
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: temporalmind-postgres
+    ports:
+      - "5433:5432"   # 5433 on host: avoids clashing with a native host Postgres on 5432
+    environment:
+      POSTGRES_USER: temporalmind
+      POSTGRES_PASSWORD: temporalmind
+      POSTGRES_DB: temporalmind
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U temporalmind -d temporalmind"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  # Frontend is optional infra — start it explicitly with `docker compose up frontend`.
+  # It talks to the backend API from the *browser*, so NEXT_PUBLIC_API_BASE defaults to
+  # localhost:8000 (the host). If the backend isn't up, the UI runs on mock data.
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        NEXT_PUBLIC_API_BASE: ${NEXT_PUBLIC_API_BASE:-http://localhost:8000}
+    container_name: temporalmind-frontend
+    ports:
+      - "3000:3000"
+
+volumes:
+  neo4j_data:
+  neo4j_logs:
+  pg_data:

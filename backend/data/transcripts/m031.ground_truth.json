@@ -1,0 +1,43 @@
+{
+  "meeting_id": "m031",
+  "date": "2025-06-19",
+  "title": "George Frost — new role at Kestrel Fund-of-Funds",
+  "participant_ids": [
+    "p-george-frost"
+  ],
+  "scenario_tags": [
+    "person-switch"
+  ],
+  "facts": [
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-george-frost",
+      "subject_label": "Person",
+      "object_id": "m031",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-06-19",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m031",
+      "extracted_at": "2025-06-19T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "George Frost attended George Frost — new role at Kestrel Fund-of-Funds"
+    },
+    {
+      "relation": "WORKS_AT",
+      "subject_id": "p-george-frost",
+      "subject_label": "Person",
+      "object_id": "firm-kestrel",
+      "object_label": "Firm",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-06-19",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m031",
+      "extracted_at": "2025-06-19T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "George Frost leaves Vantage to become a partner at Kestrel FoF"
+    }
+  ]
+}

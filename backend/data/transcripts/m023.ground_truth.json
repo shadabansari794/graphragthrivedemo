@@ -1,0 +1,60 @@
+{
+  "meeting_id": "m023",
+  "date": "2025-05-13",
+  "title": "Indus Vale Ventures × Northwind Capital Advisors — Indus Vale India Venture II (soft-circled)",
+  "participant_ids": [
+    "p-arjun-mehta",
+    "p-vikram-shah"
+  ],
+  "scenario_tags": [
+    "commitment-progression",
+    "stage-soft-circled"
+  ],
+  "facts": [
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-arjun-mehta",
+      "subject_label": "Person",
+      "object_id": "m023",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-05-13",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m023",
+      "extracted_at": "2025-05-13T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Arjun Mehta attended Indus Vale Ventures × Northwind Capital Advisors — Indus Vale India Venture II (soft-circled)"
+    },
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-vikram-shah",
+      "subject_label": "Person",
+      "object_id": "m023",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-05-13",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m023",
+      "extracted_at": "2025-05-13T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Vikram Shah attended Indus Vale Ventures × Northwind Capital Advisors — Indus Vale India Venture II (soft-circled)"
+    },
+    {
+      "relation": "COMMITTED_TO",
+      "subject_id": "firm-northwind",
+      "subject_label": "Firm",
+      "object_id": "fund-indus-venture-ii",
+      "object_label": "Fund",
+      "stage": "soft-circled",
+      "appetite": null,
+      "valid_from": "2025-05-13",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m023",
+      "extracted_at": "2025-05-13T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Northwind Capital Advisors has soft-circled Indus Vale India Venture II"
+    }
+  ]
+}

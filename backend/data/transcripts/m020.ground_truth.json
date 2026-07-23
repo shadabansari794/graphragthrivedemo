@@ -1,0 +1,76 @@
+{
+  "meeting_id": "m020",
+  "date": "2025-05-05",
+  "title": "Jadewater × Blackpine — China Buyout V pitch",
+  "participant_ids": [
+    "p-grace-wong",
+    "p-lily-huang"
+  ],
+  "scenario_tags": [
+    "contradiction",
+    "contradiction-blackpine-china",
+    "contradiction-a"
+  ],
+  "facts": [
+    {
+      "relation": "WORKS_AT",
+      "subject_id": "p-grace-wong",
+      "subject_label": "Person",
+      "object_id": "firm-blackpine",
+      "object_label": "Firm",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-05-05",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m020",
+      "extracted_at": "2025-05-05T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Grace Wong works at Blackpine Family Office"
+    },
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-grace-wong",
+      "subject_label": "Person",
+      "object_id": "m020",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-05-05",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m020",
+      "extracted_at": "2025-05-05T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Grace Wong attended Jadewater × Blackpine — China Buyout V pitch"
+    },
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-lily-huang",
+      "subject_label": "Person",
+      "object_id": "m020",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-05-05",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m020",
+      "extracted_at": "2025-05-05T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Lily Huang attended Jadewater × Blackpine — China Buyout V pitch"
+    },
+    {
+      "relation": "HAS_APPETITE_FOR",
+      "subject_id": "firm-blackpine",
+      "subject_label": "Firm",
+      "object_id": "strat-china-buyout",
+      "object_label": "Strategy",
+      "stage": null,
+      "appetite": "high",
+      "valid_from": "2025-05-05",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m020",
+      "extracted_at": "2025-05-05T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Blackpine signalled strong appetite for China buyout exposure"
+    }
+  ]
+}

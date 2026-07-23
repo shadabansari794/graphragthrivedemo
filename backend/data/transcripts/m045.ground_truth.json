@@ -1,0 +1,45 @@
+{
+  "meeting_id": "m045",
+  "date": "2025-10-02",
+  "title": "Terra Firma Infrastructure × Harborline Pension Trust — Co-invest pipeline catch-up",
+  "participant_ids": [
+    "p-david-okafor",
+    "p-sophia-reyes"
+  ],
+  "scenario_tags": [
+    "relationship-warmth",
+    "filler"
+  ],
+  "facts": [
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-david-okafor",
+      "subject_label": "Person",
+      "object_id": "m045",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-10-02",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m045",
+      "extracted_at": "2025-10-02T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "David Okafor attended Terra Firma Infrastructure × Harborline Pension Trust — Co-invest pipeline catch-up"
+    },
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-sophia-reyes",
+      "subject_label": "Person",
+      "object_id": "m045",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-10-02",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m045",
+      "extracted_at": "2025-10-02T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Sophia Reyes attended Terra Firma Infrastructure × Harborline Pension Trust — Co-invest pipeline catch-up"
+    }
+  ]
+}

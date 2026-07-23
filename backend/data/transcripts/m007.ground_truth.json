@@ -1,0 +1,106 @@
+{
+  "meeting_id": "m007",
+  "date": "2025-02-06",
+  "title": "Banyan Growth Capital × Kestrel Fund-of-Funds — Placement agent introduction",
+  "participant_ids": [
+    "p-laura-mensah",
+    "p-isabelle-moreau",
+    "p-nadia-hassan"
+  ],
+  "scenario_tags": [
+    "relationship-warmth",
+    "filler"
+  ],
+  "facts": [
+    {
+      "relation": "WORKS_AT",
+      "subject_id": "p-laura-mensah",
+      "subject_label": "Person",
+      "object_id": "firm-kestrel",
+      "object_label": "Firm",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-02-06",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m007",
+      "extracted_at": "2025-02-06T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Laura Mensah works at Kestrel Fund-of-Funds"
+    },
+    {
+      "relation": "WORKS_AT",
+      "subject_id": "p-isabelle-moreau",
+      "subject_label": "Person",
+      "object_id": "firm-kestrel",
+      "object_label": "Firm",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-02-06",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m007",
+      "extracted_at": "2025-02-06T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Isabelle Moreau works at Kestrel Fund-of-Funds"
+    },
+    {
+      "relation": "WORKS_AT",
+      "subject_id": "p-nadia-hassan",
+      "subject_label": "Person",
+      "object_id": "firm-banyan",
+      "object_label": "Firm",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-02-06",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m007",
+      "extracted_at": "2025-02-06T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Nadia Hassan works at Banyan Growth Capital"
+    },
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-laura-mensah",
+      "subject_label": "Person",
+      "object_id": "m007",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-02-06",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m007",
+      "extracted_at": "2025-02-06T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Laura Mensah attended Banyan Growth Capital × Kestrel Fund-of-Funds — Placement agent introduction"
+    },
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-isabelle-moreau",
+      "subject_label": "Person",
+      "object_id": "m007",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-02-06",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m007",
+      "extracted_at": "2025-02-06T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Isabelle Moreau attended Banyan Growth Capital × Kestrel Fund-of-Funds — Placement agent introduction"
+    },
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-nadia-hassan",
+      "subject_label": "Person",
+      "object_id": "m007",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-02-06",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m007",
+      "extracted_at": "2025-02-06T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Nadia Hassan attended Banyan Growth Capital × Kestrel Fund-of-Funds — Placement agent introduction"
+    }
+  ]
+}

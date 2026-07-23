@@ -1,0 +1,92 @@
+{
+  "meeting_id": "m044",
+  "date": "2025-09-23",
+  "title": "Storm Petrel Secondaries × Cedar Grove Endowment — Storm Petrel Secondaries IV (closed)",
+  "participant_ids": [
+    "p-priya-nair",
+    "p-tomás-vidal",
+    "p-claire-dubois",
+    "p-henry-adler"
+  ],
+  "scenario_tags": [
+    "commitment-progression",
+    "stage-closed"
+  ],
+  "facts": [
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-priya-nair",
+      "subject_label": "Person",
+      "object_id": "m044",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-09-23",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m044",
+      "extracted_at": "2025-09-23T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Priya Nair attended Storm Petrel Secondaries × Cedar Grove Endowment — Storm Petrel Secondaries IV (closed)"
+    },
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-tomás-vidal",
+      "subject_label": "Person",
+      "object_id": "m044",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-09-23",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m044",
+      "extracted_at": "2025-09-23T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Tomas Vidal attended Storm Petrel Secondaries × Cedar Grove Endowment — Storm Petrel Secondaries IV (closed)"
+    },
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-claire-dubois",
+      "subject_label": "Person",
+      "object_id": "m044",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-09-23",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m044",
+      "extracted_at": "2025-09-23T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Claire Dubois attended Storm Petrel Secondaries × Cedar Grove Endowment — Storm Petrel Secondaries IV (closed)"
+    },
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-henry-adler",
+      "subject_label": "Person",
+      "object_id": "m044",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-09-23",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m044",
+      "extracted_at": "2025-09-23T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Henry Adler attended Storm Petrel Secondaries × Cedar Grove Endowment — Storm Petrel Secondaries IV (closed)"
+    },
+    {
+      "relation": "COMMITTED_TO",
+      "subject_id": "firm-cedargrove",
+      "subject_label": "Firm",
+      "object_id": "fund-stormpetrel-sec-iv",
+      "object_label": "Fund",
+      "stage": "closed",
+      "appetite": null,
+      "valid_from": "2025-09-23",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m044",
+      "extracted_at": "2025-09-23T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Cedar Grove Endowment has closed its commitment to Storm Petrel Secondaries IV"
+    }
+  ]
+}

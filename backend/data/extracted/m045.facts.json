@@ -1,0 +1,47 @@
+[
+  {
+    "relation": "WORKS_AT",
+    "subject_id": "p-david-okafor",
+    "subject_label": "Person",
+    "object_id": "firm-harborline",
+    "object_label": "Firm",
+    "stage": null,
+    "appetite": null,
+    "valid_from": "2025-10-02",
+    "valid_to": null,
+    "extracted_from_meeting_id": "m045",
+    "extracted_at": "2025-10-02T00:00:00",
+    "confidence": 0.99,
+    "source_quote": "David Okafor (Harborline Pension Trust)"
+  },
+  {
+    "relation": "WORKS_AT",
+    "subject_id": "p-sophia-reyes",
+    "subject_label": "Person",
+    "object_id": "firm-terrafirma",
+    "object_label": "Firm",
+    "stage": null,
+    "appetite": null,
+    "valid_from": "2025-10-02",
+    "valid_to": null,
+    "extracted_from_meeting_id": "m045",
+    "extracted_at": "2025-10-02T00:00:00",
+    "confidence": 0.99,
+    "source_quote": "Sophia Reyes (Terra Firma Infrastructure)"
+  },
+  {
+    "relation": "HAS_APPETITE_FOR",
+    "subject_id": "firm-harborline",
+    "subject_label": "Firm",
+    "object_id": "strat-infra-debt",
+    "object_label": "Strategy",
+    "stage": null,
+    "appetite": "high",
+    "valid_from": "2025-10-02",
+    "valid_to": null,
+    "extracted_from_meeting_id": "m045",
+    "extracted_at": "2025-10-02T00:00:00",
+    "confidence": 0.9,
+    "source_quote": "our mandate includes a strong focus on sustainability"
+  }
+]

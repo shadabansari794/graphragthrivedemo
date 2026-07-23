@@ -1,0 +1,47 @@
+[
+  {
+    "relation": "WORKS_AT",
+    "subject_id": "p-yusuf-idris",
+    "subject_label": "Person",
+    "object_id": "firm-tancred",
+    "object_label": "Firm",
+    "stage": null,
+    "appetite": null,
+    "valid_from": "2025-04-22",
+    "valid_to": null,
+    "extracted_from_meeting_id": "m018",
+    "extracted_at": "2025-04-22T00:00:00",
+    "confidence": 0.99,
+    "source_quote": "Yusuf Idris (Tancred Sovereign Wealth)"
+  },
+  {
+    "relation": "WORKS_AT",
+    "subject_id": "p-sophia-reyes",
+    "subject_label": "Person",
+    "object_id": "firm-terrafirma",
+    "object_label": "Firm",
+    "stage": null,
+    "appetite": null,
+    "valid_from": "2025-04-22",
+    "valid_to": null,
+    "extracted_from_meeting_id": "m018",
+    "extracted_at": "2025-04-22T00:00:00",
+    "confidence": 0.99,
+    "source_quote": "Sophia Reyes (Terra Firma Infrastructure)"
+  },
+  {
+    "relation": "HAS_APPETITE_FOR",
+    "subject_id": "firm-tancred",
+    "subject_label": "Firm",
+    "object_id": "strat-infra-debt",
+    "object_label": "Strategy",
+    "stage": null,
+    "appetite": "high",
+    "valid_from": "2025-04-22",
+    "valid_to": null,
+    "extracted_from_meeting_id": "m018",
+    "extracted_at": "2025-04-22T00:00:00",
+    "confidence": 0.99,
+    "source_quote": "our appetite for infrastructure debt remains high"
+  }
+]

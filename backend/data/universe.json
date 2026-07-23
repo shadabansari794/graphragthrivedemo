@@ -1,0 +1,814 @@
+{
+  "strategies": [
+    {
+      "id": "strat-asia-private-credit",
+      "name": "Asia private credit",
+      "aliases": [
+        "Asian private credit",
+        "APAC direct lending",
+        "Asia credit"
+      ],
+      "label": "Strategy"
+    },
+    {
+      "id": "strat-sea-growth-equity",
+      "name": "SEA growth equity",
+      "aliases": [
+        "Southeast Asia growth",
+        "SEA growth",
+        "ASEAN growth equity"
+      ],
+      "label": "Strategy"
+    },
+    {
+      "id": "strat-secondaries",
+      "name": "Secondaries",
+      "aliases": [
+        "secondary funds",
+        "LP-led secondaries",
+        "GP-led secondaries"
+      ],
+      "label": "Strategy"
+    },
+    {
+      "id": "strat-infra-debt",
+      "name": "Infrastructure debt",
+      "aliases": [
+        "infra debt",
+        "infrastructure credit"
+      ],
+      "label": "Strategy"
+    },
+    {
+      "id": "strat-india-venture",
+      "name": "India venture",
+      "aliases": [
+        "India VC",
+        "Indian early-stage"
+      ],
+      "label": "Strategy"
+    },
+    {
+      "id": "strat-china-buyout",
+      "name": "China buyout",
+      "aliases": [
+        "Greater China buyout",
+        "China control equity"
+      ],
+      "label": "Strategy"
+    },
+    {
+      "id": "strat-realassets",
+      "name": "Pan-Asia real assets",
+      "aliases": [
+        "Asia real assets",
+        "real assets"
+      ],
+      "label": "Strategy"
+    },
+    {
+      "id": "strat-climate-infra",
+      "name": "Climate infrastructure",
+      "aliases": [
+        "climate infra",
+        "energy transition infrastructure"
+      ],
+      "label": "Strategy"
+    }
+  ],
+  "geographies": [
+    {
+      "id": "geo-apac",
+      "name": "APAC",
+      "aliases": [
+        "Asia-Pacific",
+        "Asia Pacific"
+      ],
+      "label": "Geography"
+    },
+    {
+      "id": "geo-sea",
+      "name": "Southeast Asia",
+      "aliases": [
+        "SEA",
+        "ASEAN"
+      ],
+      "label": "Geography"
+    },
+    {
+      "id": "geo-india",
+      "name": "India",
+      "aliases": [
+        "Indian subcontinent"
+      ],
+      "label": "Geography"
+    },
+    {
+      "id": "geo-china",
+      "name": "China",
+      "aliases": [
+        "Greater China",
+        "PRC"
+      ],
+      "label": "Geography"
+    },
+    {
+      "id": "geo-japan-korea",
+      "name": "Japan & Korea",
+      "aliases": [
+        "North Asia"
+      ],
+      "label": "Geography"
+    },
+    {
+      "id": "geo-global",
+      "name": "Global",
+      "aliases": [
+        "worldwide"
+      ],
+      "label": "Geography"
+    },
+    {
+      "id": "geo-anz",
+      "name": "Australia & NZ",
+      "aliases": [
+        "ANZ",
+        "Australasia"
+      ],
+      "label": "Geography"
+    }
+  ],
+  "firms": [
+    {
+      "id": "firm-meridian",
+      "name": "Meridian Capital Partners",
+      "kind": "LP",
+      "geography": "geo-global",
+      "aliases": [
+        "Meridian",
+        "Meridian Capital",
+        "Meridian Partners"
+      ],
+      "label": "Firm"
+    },
+    {
+      "id": "firm-tancred",
+      "name": "Tancred Sovereign Wealth",
+      "kind": "LP",
+      "geography": "geo-apac",
+      "aliases": [
+        "Tancred",
+        "Tancred SWF",
+        "TSW"
+      ],
+      "label": "Firm"
+    },
+    {
+      "id": "firm-harborline",
+      "name": "Harborline Pension Trust",
+      "kind": "LP",
+      "geography": "geo-anz",
+      "aliases": [
+        "Harborline",
+        "Harborline Pension"
+      ],
+      "label": "Firm"
+    },
+    {
+      "id": "firm-cedargrove",
+      "name": "Cedar Grove Endowment",
+      "kind": "LP",
+      "geography": "geo-global",
+      "aliases": [
+        "Cedar Grove",
+        "Cedargrove"
+      ],
+      "label": "Firm"
+    },
+    {
+      "id": "firm-blackpine",
+      "name": "Blackpine Family Office",
+      "kind": "LP",
+      "geography": "geo-china",
+      "aliases": [
+        "Blackpine",
+        "Blackpine FO"
+      ],
+      "label": "Firm"
+    },
+    {
+      "id": "firm-orient-mutual",
+      "name": "Orient Mutual Assurance",
+      "kind": "LP",
+      "geography": "geo-japan-korea",
+      "aliases": [
+        "Orient Mutual",
+        "Orient Assurance"
+      ],
+      "label": "Firm"
+    },
+    {
+      "id": "firm-kestrel",
+      "name": "Kestrel Fund-of-Funds",
+      "kind": "LP",
+      "geography": "geo-global",
+      "aliases": [
+        "Kestrel",
+        "Kestrel FoF"
+      ],
+      "label": "Firm"
+    },
+    {
+      "id": "firm-southbank",
+      "name": "Southbank Superannuation",
+      "kind": "LP",
+      "geography": "geo-anz",
+      "aliases": [
+        "Southbank",
+        "Southbank Super"
+      ],
+      "label": "Firm"
+    },
+    {
+      "id": "firm-vantage-endow",
+      "name": "Vantage University Endowment",
+      "kind": "LP",
+      "geography": "geo-global",
+      "aliases": [
+        "Vantage",
+        "Vantage Endowment"
+      ],
+      "label": "Firm"
+    },
+    {
+      "id": "firm-lumen",
+      "name": "Lumen Insurance Group",
+      "kind": "LP",
+      "geography": "geo-sea",
+      "aliases": [
+        "Lumen",
+        "Lumen Insurance"
+      ],
+      "label": "Firm"
+    },
+    {
+      "id": "firm-goldreef",
+      "name": "Gold Reef Investment Authority",
+      "kind": "LP",
+      "geography": "geo-sea",
+      "aliases": [
+        "Gold Reef",
+        "Goldreef",
+        "GRIA"
+      ],
+      "label": "Firm"
+    },
+    {
+      "id": "firm-northwind",
+      "name": "Northwind Capital Advisors",
+      "kind": "LP",
+      "geography": "geo-india",
+      "aliases": [
+        "Northwind",
+        "Northwind Advisors"
+      ],
+      "label": "Firm"
+    },
+    {
+      "id": "firm-arclight",
+      "name": "Arclight Asia",
+      "kind": "GP",
+      "geography": "geo-apac",
+      "aliases": [
+        "Arclight",
+        "Arclight Asia Partners"
+      ],
+      "label": "Firm"
+    },
+    {
+      "id": "firm-summit-peak",
+      "name": "Summit Peak Capital",
+      "kind": "GP",
+      "geography": "geo-sea",
+      "aliases": [
+        "Summit Peak",
+        "SPC"
+      ],
+      "label": "Firm"
+    },
+    {
+      "id": "firm-jadewater",
+      "name": "Jadewater Partners",
+      "kind": "GP",
+      "geography": "geo-china",
+      "aliases": [
+        "Jadewater",
+        "Jade Water"
+      ],
+      "label": "Firm"
+    },
+    {
+      "id": "firm-banyan",
+      "name": "Banyan Growth Capital",
+      "kind": "GP",
+      "geography": "geo-sea",
+      "aliases": [
+        "Banyan",
+        "Banyan Growth"
+      ],
+      "label": "Firm"
+    },
+    {
+      "id": "firm-indus-vale",
+      "name": "Indus Vale Ventures",
+      "kind": "GP",
+      "geography": "geo-india",
+      "aliases": [
+        "Indus Vale",
+        "IVV"
+      ],
+      "label": "Firm"
+    },
+    {
+      "id": "firm-stormpetrel",
+      "name": "Storm Petrel Secondaries",
+      "kind": "GP",
+      "geography": "geo-global",
+      "aliases": [
+        "Storm Petrel",
+        "Stormpetrel"
+      ],
+      "label": "Firm"
+    },
+    {
+      "id": "firm-terrafirma",
+      "name": "Terra Firma Infrastructure",
+      "kind": "GP",
+      "geography": "geo-apac",
+      "aliases": [
+        "Terra Firma",
+        "Terrafirma Infra"
+      ],
+      "label": "Firm"
+    },
+    {
+      "id": "firm-brightstraits",
+      "name": "Bright Straits Capital",
+      "kind": "GP",
+      "geography": "geo-sea",
+      "aliases": [
+        "Bright Straits",
+        "Brightstraits"
+      ],
+      "label": "Firm"
+    }
+  ],
+  "funds": [
+    {
+      "id": "fund-arclight-credit-iii",
+      "name": "Arclight Asia Credit Fund III",
+      "gp_firm_id": "firm-arclight",
+      "strategy_id": "strat-asia-private-credit",
+      "geography_id": "geo-apac",
+      "vintage": 2024,
+      "target_size_musd": 1200.0,
+      "aliases": [
+        "Arclight Credit III",
+        "AACF III"
+      ],
+      "label": "Fund"
+    },
+    {
+      "id": "fund-summit-growth-ii",
+      "name": "Summit Peak SEA Growth II",
+      "gp_firm_id": "firm-summit-peak",
+      "strategy_id": "strat-sea-growth-equity",
+      "geography_id": "geo-sea",
+      "vintage": 2024,
+      "target_size_musd": 800.0,
+      "aliases": [
+        "Summit Peak Growth II",
+        "SPSG II"
+      ],
+      "label": "Fund"
+    },
+    {
+      "id": "fund-jadewater-buyout-v",
+      "name": "Jadewater China Buyout V",
+      "gp_firm_id": "firm-jadewater",
+      "strategy_id": "strat-china-buyout",
+      "geography_id": "geo-china",
+      "vintage": 2023,
+      "target_size_musd": 1500.0,
+      "aliases": [
+        "Jadewater Buyout V",
+        "JCB V"
+      ],
+      "label": "Fund"
+    },
+    {
+      "id": "fund-banyan-growth-iii",
+      "name": "Banyan SEA Growth Fund III",
+      "gp_firm_id": "firm-banyan",
+      "strategy_id": "strat-sea-growth-equity",
+      "geography_id": "geo-sea",
+      "vintage": 2024,
+      "target_size_musd": 650.0,
+      "aliases": [
+        "Banyan Growth III",
+        "BSGF III"
+      ],
+      "label": "Fund"
+    },
+    {
+      "id": "fund-indus-venture-ii",
+      "name": "Indus Vale India Venture II",
+      "gp_firm_id": "firm-indus-vale",
+      "strategy_id": "strat-india-venture",
+      "geography_id": "geo-india",
+      "vintage": 2024,
+      "target_size_musd": 400.0,
+      "aliases": [
+        "Indus Vale Venture II",
+        "IVV II"
+      ],
+      "label": "Fund"
+    },
+    {
+      "id": "fund-stormpetrel-sec-iv",
+      "name": "Storm Petrel Secondaries IV",
+      "gp_firm_id": "firm-stormpetrel",
+      "strategy_id": "strat-secondaries",
+      "geography_id": "geo-global",
+      "vintage": 2024,
+      "target_size_musd": 2000.0,
+      "aliases": [
+        "Storm Petrel Sec IV",
+        "SPS IV"
+      ],
+      "label": "Fund"
+    },
+    {
+      "id": "fund-terrafirma-infra-ii",
+      "name": "Terra Firma Asia Infra Debt II",
+      "gp_firm_id": "firm-terrafirma",
+      "strategy_id": "strat-infra-debt",
+      "geography_id": "geo-apac",
+      "vintage": 2023,
+      "target_size_musd": 1100.0,
+      "aliases": [
+        "Terra Firma Infra Debt II",
+        "TFID II"
+      ],
+      "label": "Fund"
+    },
+    {
+      "id": "fund-brightstraits-credit-i",
+      "name": "Bright Straits Asia Credit I",
+      "gp_firm_id": "firm-brightstraits",
+      "strategy_id": "strat-asia-private-credit",
+      "geography_id": "geo-sea",
+      "vintage": 2024,
+      "target_size_musd": 500.0,
+      "aliases": [
+        "Bright Straits Credit I",
+        "BSAC I"
+      ],
+      "label": "Fund"
+    },
+    {
+      "id": "fund-arclight-climate-i",
+      "name": "Arclight Climate Infrastructure I",
+      "gp_firm_id": "firm-arclight",
+      "strategy_id": "strat-climate-infra",
+      "geography_id": "geo-apac",
+      "vintage": 2024,
+      "target_size_musd": 900.0,
+      "aliases": [
+        "Arclight Climate I",
+        "ACI I"
+      ],
+      "label": "Fund"
+    },
+    {
+      "id": "fund-jadewater-realassets-ii",
+      "name": "Jadewater Pan-Asia Real Assets II",
+      "gp_firm_id": "firm-jadewater",
+      "strategy_id": "strat-realassets",
+      "geography_id": "geo-apac",
+      "vintage": 2023,
+      "target_size_musd": 1300.0,
+      "aliases": [
+        "Jadewater Real Assets II",
+        "JRA II"
+      ],
+      "label": "Fund"
+    }
+  ],
+  "people": [
+    {
+      "id": "p-rob-chen",
+      "name": "Robert Chen",
+      "role": "Head of Private Markets",
+      "aliases": [
+        "Rob Chen",
+        "Rob Chen, Meridian",
+        "Robert Chen at Meridian Capital"
+      ],
+      "label": "Person"
+    },
+    {
+      "id": "p-anita-rao",
+      "name": "Anita Rao",
+      "role": "Senior Investment Director",
+      "aliases": [
+        "Anita Rao",
+        "A. Rao"
+      ],
+      "label": "Person"
+    },
+    {
+      "id": "p-yusuf-idris",
+      "name": "Yusuf Idris",
+      "role": "Deputy CIO",
+      "aliases": [
+        "Yusuf Idris",
+        "Y. Idris"
+      ],
+      "label": "Person"
+    },
+    {
+      "id": "p-mei-lin",
+      "name": "Mei Lin Tan",
+      "role": "Portfolio Manager, Private Credit",
+      "aliases": [
+        "Mei Lin",
+        "Mei Lin Tan",
+        "Ms Tan"
+      ],
+      "label": "Person"
+    },
+    {
+      "id": "p-david-okafor",
+      "name": "David Okafor",
+      "role": "Head of Alternatives",
+      "aliases": [
+        "Dave Okafor",
+        "David Okafor"
+      ],
+      "label": "Person"
+    },
+    {
+      "id": "p-priya-nair",
+      "name": "Priya Nair",
+      "role": "Investment Officer",
+      "aliases": [
+        "Priya Nair",
+        "P. Nair"
+      ],
+      "label": "Person"
+    },
+    {
+      "id": "p-tomás-vidal",
+      "name": "Tomas Vidal",
+      "role": "Managing Director",
+      "aliases": [
+        "Tomas Vidal",
+        "Tomás Vidal",
+        "Tom Vidal"
+      ],
+      "label": "Person"
+    },
+    {
+      "id": "p-grace-wong",
+      "name": "Grace Wong",
+      "role": "Principal",
+      "aliases": [
+        "Grace Wong",
+        "G. Wong"
+      ],
+      "label": "Person"
+    },
+    {
+      "id": "p-kenji-sato",
+      "name": "Kenji Sato",
+      "role": "Head of Overseas Investments",
+      "aliases": [
+        "Kenji Sato",
+        "K. Sato"
+      ],
+      "label": "Person"
+    },
+    {
+      "id": "p-laura-mensah",
+      "name": "Laura Mensah",
+      "role": "Partner",
+      "aliases": [
+        "Laura Mensah",
+        "L. Mensah"
+      ],
+      "label": "Person"
+    },
+    {
+      "id": "p-sanjay-gupta",
+      "name": "Sanjay Gupta",
+      "role": "Senior Associate",
+      "aliases": [
+        "Sanjay Gupta",
+        "S. Gupta"
+      ],
+      "label": "Person"
+    },
+    {
+      "id": "p-emma-clarke",
+      "name": "Emma Clarke",
+      "role": "Portfolio Manager",
+      "aliases": [
+        "Emma Clarke",
+        "E. Clarke"
+      ],
+      "label": "Person"
+    },
+    {
+      "id": "p-michael-brandt",
+      "name": "Michael Brandt",
+      "role": "Chief Investment Officer",
+      "aliases": [
+        "Mike Brandt",
+        "Michael Brandt",
+        "M. Brandt"
+      ],
+      "label": "Person"
+    },
+    {
+      "id": "p-siti-rahman",
+      "name": "Siti Rahman",
+      "role": "Head of Alternatives",
+      "aliases": [
+        "Siti Rahman",
+        "S. Rahman"
+      ],
+      "label": "Person"
+    },
+    {
+      "id": "p-farah-aziz",
+      "name": "Farah Aziz",
+      "role": "Investment Director",
+      "aliases": [
+        "Farah Aziz",
+        "F. Aziz"
+      ],
+      "label": "Person"
+    },
+    {
+      "id": "p-arjun-mehta",
+      "name": "Arjun Mehta",
+      "role": "Managing Partner",
+      "aliases": [
+        "Arjun Mehta",
+        "A. Mehta"
+      ],
+      "label": "Person"
+    },
+    {
+      "id": "p-helen-zhou",
+      "name": "Helen Zhou",
+      "role": "Managing Partner",
+      "aliases": [
+        "Helen Zhou",
+        "H. Zhou"
+      ],
+      "label": "Person"
+    },
+    {
+      "id": "p-marcus-tan",
+      "name": "Marcus Tan",
+      "role": "Partner, IR",
+      "aliases": [
+        "Marcus Tan",
+        "M. Tan"
+      ],
+      "label": "Person"
+    },
+    {
+      "id": "p-olivia-ng",
+      "name": "Olivia Ng",
+      "role": "Founding Partner",
+      "aliases": [
+        "Olivia Ng",
+        "O. Ng"
+      ],
+      "label": "Person"
+    },
+    {
+      "id": "p-ben-carter",
+      "name": "Ben Carter",
+      "role": "Head of Investor Relations",
+      "aliases": [
+        "Ben Carter",
+        "Benjamin Carter"
+      ],
+      "label": "Person"
+    },
+    {
+      "id": "p-lily-huang",
+      "name": "Lily Huang",
+      "role": "Partner",
+      "aliases": [
+        "Lily Huang",
+        "L. Huang"
+      ],
+      "label": "Person"
+    },
+    {
+      "id": "p-raj-patel",
+      "name": "Raj Patel",
+      "role": "Managing Director",
+      "aliases": [
+        "Raj Patel",
+        "R. Patel"
+      ],
+      "label": "Person"
+    },
+    {
+      "id": "p-nadia-hassan",
+      "name": "Nadia Hassan",
+      "role": "IR Partner",
+      "aliases": [
+        "Nadia Hassan",
+        "N. Hassan"
+      ],
+      "label": "Person"
+    },
+    {
+      "id": "p-vikram-shah",
+      "name": "Vikram Shah",
+      "role": "General Partner",
+      "aliases": [
+        "Vikram Shah",
+        "V. Shah"
+      ],
+      "label": "Person"
+    },
+    {
+      "id": "p-claire-dubois",
+      "name": "Claire Dubois",
+      "role": "Partner, Secondaries",
+      "aliases": [
+        "Claire Dubois",
+        "C. Dubois"
+      ],
+      "label": "Person"
+    },
+    {
+      "id": "p-henry-adler",
+      "name": "Henry Adler",
+      "role": "Managing Partner",
+      "aliases": [
+        "Henry Adler",
+        "H. Adler"
+      ],
+      "label": "Person"
+    },
+    {
+      "id": "p-sophia-reyes",
+      "name": "Sophia Reyes",
+      "role": "Head of Fundraising",
+      "aliases": [
+        "Sophia Reyes",
+        "S. Reyes"
+      ],
+      "label": "Person"
+    },
+    {
+      "id": "p-daniel-lim",
+      "name": "Daniel Lim",
+      "role": "Founding Partner",
+      "aliases": [
+        "Daniel Lim",
+        "Dan Lim"
+      ],
+      "label": "Person"
+    },
+    {
+      "id": "p-isabelle-moreau",
+      "name": "Isabelle Moreau",
+      "role": "Placement Agent",
+      "aliases": [
+        "Isabelle Moreau",
+        "Isabelle Moreau, Kestrel"
+      ],
+      "label": "Person"
+    },
+    {
+      "id": "p-george-frost",
+      "name": "George Frost",
+      "role": "Senior Advisor",
+      "aliases": [
+        "George Frost",
+        "G. Frost"
+      ],
+      "label": "Person"
+    }
+  ]
+}

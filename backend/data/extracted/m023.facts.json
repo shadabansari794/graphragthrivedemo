@@ -1,0 +1,62 @@
+[
+  {
+    "relation": "WORKS_AT",
+    "subject_id": "p-arjun-mehta",
+    "subject_label": "Person",
+    "object_id": "firm-northwind",
+    "object_label": "Firm",
+    "stage": null,
+    "appetite": null,
+    "valid_from": "2025-05-13",
+    "valid_to": null,
+    "extracted_from_meeting_id": "m023",
+    "extracted_at": "2025-05-13T00:00:00",
+    "confidence": 0.99,
+    "source_quote": "Arjun Mehta (Northwind Capital Advisors)"
+  },
+  {
+    "relation": "WORKS_AT",
+    "subject_id": "p-vikram-shah",
+    "subject_label": "Person",
+    "object_id": "firm-indus-vale",
+    "object_label": "Firm",
+    "stage": null,
+    "appetite": null,
+    "valid_from": "2025-05-13",
+    "valid_to": null,
+    "extracted_from_meeting_id": "m023",
+    "extracted_at": "2025-05-13T00:00:00",
+    "confidence": 0.99,
+    "source_quote": "Vikram Shah (Indus Vale Ventures)"
+  },
+  {
+    "relation": "MANAGES",
+    "subject_id": "firm-indus-vale",
+    "subject_label": "Firm",
+    "object_id": "fund-indus-venture-ii",
+    "object_label": "Fund",
+    "stage": null,
+    "appetite": null,
+    "valid_from": "2025-05-13",
+    "valid_to": null,
+    "extracted_from_meeting_id": "m023",
+    "extracted_at": "2025-05-13T00:00:00",
+    "confidence": 0.99,
+    "source_quote": "Indus Vale India Venture II"
+  },
+  {
+    "relation": "COMMITTED_TO",
+    "subject_id": "firm-northwind",
+    "subject_label": "Firm",
+    "object_id": "fund-indus-venture-ii",
+    "object_label": "Fund",
+    "stage": "soft-circled",
+    "appetite": null,
+    "valid_from": "2025-05-13",
+    "valid_to": null,
+    "extracted_from_meeting_id": "m023",
+    "extracted_at": "2025-05-13T00:00:00",
+    "confidence": 0.99,
+    "source_quote": "Northwind Capital Advisors has indeed soft-circled Indus Vale India Venture II"
+  }
+]

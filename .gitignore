@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.pytest_cache/
+*.egg-info/
+data/transcripts/*.md
+data/transcripts/*.ground_truth.json
+data/universe.json
+node_modules/
+.next/

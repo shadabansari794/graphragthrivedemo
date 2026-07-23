@@ -1,0 +1,121 @@
+{
+  "meeting_id": "m033",
+  "date": "2025-07-01",
+  "title": "Jadewater × Southbank — Buyout V closing call",
+  "participant_ids": [
+    "p-emma-clarke",
+    "p-lily-huang"
+  ],
+  "scenario_tags": [
+    "contradiction",
+    "contradiction-southbank-commit",
+    "contradiction-a"
+  ],
+  "facts": [
+    {
+      "relation": "WORKS_AT",
+      "subject_id": "p-emma-clarke",
+      "subject_label": "Person",
+      "object_id": "firm-southbank",
+      "object_label": "Firm",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-07-01",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m033",
+      "extracted_at": "2025-07-01T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Emma Clarke works at Southbank Superannuation"
+    },
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-emma-clarke",
+      "subject_label": "Person",
+      "object_id": "m033",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-07-01",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m033",
+      "extracted_at": "2025-07-01T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Emma Clarke attended Jadewater × Southbank — Buyout V closing call"
+    },
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-lily-huang",
+      "subject_label": "Person",
+      "object_id": "m033",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-07-01",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m033",
+      "extracted_at": "2025-07-01T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Lily Huang attended Jadewater × Southbank — Buyout V closing call"
+    },
+    {
+      "relation": "MANAGES",
+      "subject_id": "firm-jadewater",
+      "subject_label": "Firm",
+      "object_id": "fund-jadewater-buyout-v",
+      "object_label": "Fund",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-07-01",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m033",
+      "extracted_at": "2025-07-01T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Jadewater China Buyout V is managed by its GP"
+    },
+    {
+      "relation": "FOCUSES_ON",
+      "subject_id": "fund-jadewater-buyout-v",
+      "subject_label": "Fund",
+      "object_id": "strat-china-buyout",
+      "object_label": "Strategy",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-07-01",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m033",
+      "extracted_at": "2025-07-01T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Jadewater China Buyout V focuses on this strategy"
+    },
+    {
+      "relation": "FOCUSES_ON",
+      "subject_id": "fund-jadewater-buyout-v",
+      "subject_label": "Fund",
+      "object_id": "geo-china",
+      "object_label": "Geography",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-07-01",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m033",
+      "extracted_at": "2025-07-01T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Jadewater China Buyout V focuses on this geography"
+    },
+    {
+      "relation": "COMMITTED_TO",
+      "subject_id": "firm-southbank",
+      "subject_label": "Firm",
+      "object_id": "fund-jadewater-buyout-v",
+      "object_label": "Fund",
+      "stage": "committed",
+      "appetite": null,
+      "valid_from": "2025-07-01",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m033",
+      "extracted_at": "2025-07-01T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Southbank confirmed it has committed to Jadewater China Buyout V"
+    }
+  ]
+}

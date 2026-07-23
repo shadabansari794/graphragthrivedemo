@@ -1,0 +1,76 @@
+{
+  "meeting_id": "m024",
+  "date": "2025-05-20",
+  "title": "Summit Peak Capital × Harborline Pension Trust — Summit Peak SEA Growth II (soft-circled)",
+  "participant_ids": [
+    "p-david-okafor",
+    "p-olivia-ng",
+    "p-ben-carter"
+  ],
+  "scenario_tags": [
+    "commitment-progression",
+    "stage-soft-circled"
+  ],
+  "facts": [
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-david-okafor",
+      "subject_label": "Person",
+      "object_id": "m024",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-05-20",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m024",
+      "extracted_at": "2025-05-20T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "David Okafor attended Summit Peak Capital × Harborline Pension Trust — Summit Peak SEA Growth II (soft-circled)"
+    },
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-olivia-ng",
+      "subject_label": "Person",
+      "object_id": "m024",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-05-20",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m024",
+      "extracted_at": "2025-05-20T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Olivia Ng attended Summit Peak Capital × Harborline Pension Trust — Summit Peak SEA Growth II (soft-circled)"
+    },
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-ben-carter",
+      "subject_label": "Person",
+      "object_id": "m024",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-05-20",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m024",
+      "extracted_at": "2025-05-20T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Ben Carter attended Summit Peak Capital × Harborline Pension Trust — Summit Peak SEA Growth II (soft-circled)"
+    },
+    {
+      "relation": "COMMITTED_TO",
+      "subject_id": "firm-harborline",
+      "subject_label": "Firm",
+      "object_id": "fund-summit-growth-ii",
+      "object_label": "Fund",
+      "stage": "soft-circled",
+      "appetite": null,
+      "valid_from": "2025-05-20",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m024",
+      "extracted_at": "2025-05-20T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Harborline Pension Trust has soft-circled Summit Peak SEA Growth II"
+    }
+  ]
+}

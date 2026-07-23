@@ -1,0 +1,61 @@
+{
+  "meeting_id": "m028",
+  "date": "2025-06-10",
+  "title": "Storm Petrel × Vantage — secondaries intro",
+  "participant_ids": [
+    "p-michael-brandt",
+    "p-claire-dubois"
+  ],
+  "scenario_tags": [
+    "contradiction",
+    "contradiction-vantage-secondaries",
+    "contradiction-a"
+  ],
+  "facts": [
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-michael-brandt",
+      "subject_label": "Person",
+      "object_id": "m028",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-06-10",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m028",
+      "extracted_at": "2025-06-10T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Michael Brandt attended Storm Petrel × Vantage — secondaries intro"
+    },
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-claire-dubois",
+      "subject_label": "Person",
+      "object_id": "m028",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-06-10",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m028",
+      "extracted_at": "2025-06-10T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Claire Dubois attended Storm Petrel × Vantage — secondaries intro"
+    },
+    {
+      "relation": "HAS_APPETITE_FOR",
+      "subject_id": "firm-vantage-endow",
+      "subject_label": "Firm",
+      "object_id": "strat-secondaries",
+      "object_label": "Strategy",
+      "stage": null,
+      "appetite": "high",
+      "valid_from": "2025-06-10",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m028",
+      "extracted_at": "2025-06-10T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Vantage expressed high appetite for secondaries this cycle"
+    }
+  ]
+}

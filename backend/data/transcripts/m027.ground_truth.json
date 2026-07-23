@@ -1,0 +1,92 @@
+{
+  "meeting_id": "m027",
+  "date": "2025-06-10",
+  "title": "Arclight Asia × Meridian Capital Partners — Arclight Asia Credit Fund III (committed)",
+  "participant_ids": [
+    "p-rob-chen",
+    "p-anita-rao",
+    "p-helen-zhou",
+    "p-marcus-tan"
+  ],
+  "scenario_tags": [
+    "commitment-progression",
+    "stage-committed"
+  ],
+  "facts": [
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-rob-chen",
+      "subject_label": "Person",
+      "object_id": "m027",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-06-10",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m027",
+      "extracted_at": "2025-06-10T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Robert Chen attended Arclight Asia × Meridian Capital Partners — Arclight Asia Credit Fund III (committed)"
+    },
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-anita-rao",
+      "subject_label": "Person",
+      "object_id": "m027",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-06-10",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m027",
+      "extracted_at": "2025-06-10T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Anita Rao attended Arclight Asia × Meridian Capital Partners — Arclight Asia Credit Fund III (committed)"
+    },
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-helen-zhou",
+      "subject_label": "Person",
+      "object_id": "m027",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-06-10",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m027",
+      "extracted_at": "2025-06-10T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Helen Zhou attended Arclight Asia × Meridian Capital Partners — Arclight Asia Credit Fund III (committed)"
+    },
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-marcus-tan",
+      "subject_label": "Person",
+      "object_id": "m027",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-06-10",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m027",
+      "extracted_at": "2025-06-10T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Marcus Tan attended Arclight Asia × Meridian Capital Partners — Arclight Asia Credit Fund III (committed)"
+    },
+    {
+      "relation": "COMMITTED_TO",
+      "subject_id": "firm-meridian",
+      "subject_label": "Firm",
+      "object_id": "fund-arclight-credit-iii",
+      "object_label": "Fund",
+      "stage": "committed",
+      "appetite": null,
+      "valid_from": "2025-06-10",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m027",
+      "extracted_at": "2025-06-10T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Meridian Capital Partners has committed to Arclight Asia Credit Fund III"
+    }
+  ]
+}

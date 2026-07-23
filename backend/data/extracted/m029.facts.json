@@ -1,0 +1,32 @@
+[
+  {
+    "relation": "WORKS_AT",
+    "subject_id": "p-michael-brandt",
+    "subject_label": "Person",
+    "object_id": "firm-vantage-endow",
+    "object_label": "Firm",
+    "stage": null,
+    "appetite": null,
+    "valid_from": "2025-06-16",
+    "valid_to": null,
+    "extracted_from_meeting_id": "m029",
+    "extracted_at": "2025-06-16T00:00:00",
+    "confidence": 0.99,
+    "source_quote": "Michael Brandt (Vantage University Endowment)"
+  },
+  {
+    "relation": "WORKS_AT",
+    "subject_id": "p-laura-mensah",
+    "subject_label": "Person",
+    "object_id": "firm-kestrel",
+    "object_label": "Firm",
+    "stage": null,
+    "appetite": null,
+    "valid_from": "2025-06-16",
+    "valid_to": null,
+    "extracted_from_meeting_id": "m029",
+    "extracted_at": "2025-06-16T00:00:00",
+    "confidence": 0.99,
+    "source_quote": "Laura Mensah (Kestrel Fund-of-Funds)"
+  }
+]

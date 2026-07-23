@@ -1,0 +1,62 @@
+[
+  {
+    "relation": "WORKS_AT",
+    "subject_id": "p-emma-clarke",
+    "subject_label": "Person",
+    "object_id": "firm-southbank",
+    "object_label": "Firm",
+    "stage": null,
+    "appetite": null,
+    "valid_from": "2025-07-07",
+    "valid_to": null,
+    "extracted_from_meeting_id": "m034",
+    "extracted_at": "2025-07-07T00:00:00",
+    "confidence": 0.99,
+    "source_quote": "Emma Clarke (Southbank Superannuation)"
+  },
+  {
+    "relation": "WORKS_AT",
+    "subject_id": "p-lily-huang",
+    "subject_label": "Person",
+    "object_id": "firm-jadewater",
+    "object_label": "Firm",
+    "stage": null,
+    "appetite": null,
+    "valid_from": "2025-07-07",
+    "valid_to": null,
+    "extracted_from_meeting_id": "m034",
+    "extracted_at": "2025-07-07T00:00:00",
+    "confidence": 0.99,
+    "source_quote": "Lily Huang (Jadewater Partners)"
+  },
+  {
+    "relation": "MANAGES",
+    "subject_id": "firm-jadewater",
+    "subject_label": "Firm",
+    "object_id": "fund-jadewater-buyout-v",
+    "object_label": "Fund",
+    "stage": null,
+    "appetite": null,
+    "valid_from": "2025-07-07",
+    "valid_to": null,
+    "extracted_from_meeting_id": "m034",
+    "extracted_at": "2025-07-07T00:00:00",
+    "confidence": 0.99,
+    "source_quote": "Jadewater's Buyout fund strategy"
+  },
+  {
+    "relation": "COMMITTED_TO",
+    "subject_id": "firm-southbank",
+    "subject_label": "Firm",
+    "object_id": "fund-jadewater-buyout-v",
+    "object_label": "Fund",
+    "stage": "considering",
+    "appetite": null,
+    "valid_from": "2025-07-07",
+    "valid_to": null,
+    "extracted_from_meeting_id": "m034",
+    "extracted_at": "2025-07-07T00:00:00",
+    "confidence": 0.8,
+    "source_quote": "we're now only considering allocating to the Buyout V fund"
+  }
+]

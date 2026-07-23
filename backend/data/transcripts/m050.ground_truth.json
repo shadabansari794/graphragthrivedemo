@@ -1,0 +1,45 @@
+{
+  "meeting_id": "m050",
+  "date": "2025-12-03",
+  "title": "Indus Vale Ventures × Northwind Capital Advisors — Year-end portfolio review",
+  "participant_ids": [
+    "p-arjun-mehta",
+    "p-vikram-shah"
+  ],
+  "scenario_tags": [
+    "relationship-warmth",
+    "filler"
+  ],
+  "facts": [
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-arjun-mehta",
+      "subject_label": "Person",
+      "object_id": "m050",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-12-03",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m050",
+      "extracted_at": "2025-12-03T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Arjun Mehta attended Indus Vale Ventures × Northwind Capital Advisors — Year-end portfolio review"
+    },
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-vikram-shah",
+      "subject_label": "Person",
+      "object_id": "m050",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-12-03",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m050",
+      "extracted_at": "2025-12-03T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Vikram Shah attended Indus Vale Ventures × Northwind Capital Advisors — Year-end portfolio review"
+    }
+  ]
+}

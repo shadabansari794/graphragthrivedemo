@@ -1,0 +1,61 @@
+{
+  "meeting_id": "m022",
+  "date": "2025-05-12",
+  "title": "Arclight × Blackpine — portfolio review",
+  "participant_ids": [
+    "p-grace-wong",
+    "p-helen-zhou"
+  ],
+  "scenario_tags": [
+    "contradiction",
+    "contradiction-blackpine-china",
+    "contradiction-b"
+  ],
+  "facts": [
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-grace-wong",
+      "subject_label": "Person",
+      "object_id": "m022",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-05-12",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m022",
+      "extracted_at": "2025-05-12T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Grace Wong attended Arclight × Blackpine — portfolio review"
+    },
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-helen-zhou",
+      "subject_label": "Person",
+      "object_id": "m022",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-05-12",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m022",
+      "extracted_at": "2025-05-12T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Helen Zhou attended Arclight × Blackpine — portfolio review"
+    },
+    {
+      "relation": "HAS_APPETITE_FOR",
+      "subject_id": "firm-blackpine",
+      "subject_label": "Firm",
+      "object_id": "strat-china-buyout",
+      "object_label": "Strategy",
+      "stage": null,
+      "appetite": "none",
+      "valid_from": "2025-05-12",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m022",
+      "extracted_at": "2025-05-12T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Blackpine stated it is exiting China and has no appetite for China buyout"
+    }
+  ]
+}

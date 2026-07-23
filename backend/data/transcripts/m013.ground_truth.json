@@ -1,0 +1,74 @@
+{
+  "meeting_id": "m013",
+  "date": "2025-03-11",
+  "title": "Arclight Asia × Gold Reef Investment Authority — appetite review (Climate infrastructure)",
+  "participant_ids": [
+    "p-farah-aziz",
+    "p-helen-zhou"
+  ],
+  "scenario_tags": [
+    "appetite-change"
+  ],
+  "facts": [
+    {
+      "relation": "WORKS_AT",
+      "subject_id": "p-farah-aziz",
+      "subject_label": "Person",
+      "object_id": "firm-goldreef",
+      "object_label": "Firm",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-03-11",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m013",
+      "extracted_at": "2025-03-11T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Farah Aziz works at Gold Reef Investment Authority"
+    },
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-farah-aziz",
+      "subject_label": "Person",
+      "object_id": "m013",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-03-11",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m013",
+      "extracted_at": "2025-03-11T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Farah Aziz attended Arclight Asia × Gold Reef Investment Authority — appetite review (Climate infrastructure)"
+    },
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-helen-zhou",
+      "subject_label": "Person",
+      "object_id": "m013",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-03-11",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m013",
+      "extracted_at": "2025-03-11T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Helen Zhou attended Arclight Asia × Gold Reef Investment Authority — appetite review (Climate infrastructure)"
+    },
+    {
+      "relation": "HAS_APPETITE_FOR",
+      "subject_id": "firm-goldreef",
+      "subject_label": "Firm",
+      "object_id": "strat-climate-infra",
+      "object_label": "Strategy",
+      "stage": null,
+      "appetite": "moderate",
+      "valid_from": "2025-03-11",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m013",
+      "extracted_at": "2025-03-11T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Gold Reef Investment Authority appetite for Climate infrastructure is moderate — exploring climate infra selectively"
+    }
+  ]
+}

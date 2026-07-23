@@ -1,0 +1,61 @@
+{
+  "meeting_id": "m034",
+  "date": "2025-07-07",
+  "title": "Jadewater × Southbank — IC follow-up",
+  "participant_ids": [
+    "p-emma-clarke",
+    "p-lily-huang"
+  ],
+  "scenario_tags": [
+    "contradiction",
+    "contradiction-southbank-commit",
+    "contradiction-b"
+  ],
+  "facts": [
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-emma-clarke",
+      "subject_label": "Person",
+      "object_id": "m034",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-07-07",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m034",
+      "extracted_at": "2025-07-07T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Emma Clarke attended Jadewater × Southbank — IC follow-up"
+    },
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-lily-huang",
+      "subject_label": "Person",
+      "object_id": "m034",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-07-07",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m034",
+      "extracted_at": "2025-07-07T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Lily Huang attended Jadewater × Southbank — IC follow-up"
+    },
+    {
+      "relation": "COMMITTED_TO",
+      "subject_id": "firm-southbank",
+      "subject_label": "Firm",
+      "object_id": "fund-jadewater-buyout-v",
+      "object_label": "Fund",
+      "stage": "considering",
+      "appetite": null,
+      "valid_from": "2025-07-07",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m034",
+      "extracted_at": "2025-07-07T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Southbank walked it back — still only considering Buyout V, no commitment made"
+    }
+  ]
+}

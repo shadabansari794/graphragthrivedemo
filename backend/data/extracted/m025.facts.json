@@ -1,0 +1,62 @@
+[
+  {
+    "relation": "WORKS_AT",
+    "subject_id": "p-priya-nair",
+    "subject_label": "Person",
+    "object_id": "firm-cedargrove",
+    "object_label": "Firm",
+    "stage": null,
+    "appetite": null,
+    "valid_from": "2025-05-27",
+    "valid_to": null,
+    "extracted_from_meeting_id": "m025",
+    "extracted_at": "2025-05-27T00:00:00",
+    "confidence": 0.99,
+    "source_quote": "Priya Nair (Cedar Grove Endowment)"
+  },
+  {
+    "relation": "WORKS_AT",
+    "subject_id": "p-claire-dubois",
+    "subject_label": "Person",
+    "object_id": "firm-stormpetrel",
+    "object_label": "Firm",
+    "stage": null,
+    "appetite": null,
+    "valid_from": "2025-05-27",
+    "valid_to": null,
+    "extracted_from_meeting_id": "m025",
+    "extracted_at": "2025-05-27T00:00:00",
+    "confidence": 0.99,
+    "source_quote": "Claire Dubois (Storm Petrel Secondaries)"
+  },
+  {
+    "relation": "MANAGES",
+    "subject_id": "firm-stormpetrel",
+    "subject_label": "Firm",
+    "object_id": "fund-stormpetrel-sec-iv",
+    "object_label": "Fund",
+    "stage": null,
+    "appetite": null,
+    "valid_from": "2025-05-27",
+    "valid_to": null,
+    "extracted_from_meeting_id": "m025",
+    "extracted_at": "2025-05-27T00:00:00",
+    "confidence": 0.95,
+    "source_quote": "Storm Petrel's evolution into secondaries"
+  },
+  {
+    "relation": "COMMITTED_TO",
+    "subject_id": "firm-cedargrove",
+    "subject_label": "Firm",
+    "object_id": "fund-stormpetrel-sec-iv",
+    "object_label": "Fund",
+    "stage": "considering",
+    "appetite": null,
+    "valid_from": "2025-05-27",
+    "valid_to": null,
+    "extracted_from_meeting_id": "m025",
+    "extracted_at": "2025-05-27T00:00:00",
+    "confidence": 0.8,
+    "source_quote": "Our investment committee is considering a range of allocation options for our secondary portfolio"
+  }
+]

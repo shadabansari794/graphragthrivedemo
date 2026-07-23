@@ -1,0 +1,43 @@
+{
+  "meeting_id": "m019",
+  "date": "2025-05-02",
+  "title": "Isabelle Moreau — new role at Summit Peak Capital",
+  "participant_ids": [
+    "p-isabelle-moreau"
+  ],
+  "scenario_tags": [
+    "person-switch"
+  ],
+  "facts": [
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-isabelle-moreau",
+      "subject_label": "Person",
+      "object_id": "m019",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-05-02",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m019",
+      "extracted_at": "2025-05-02T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Isabelle Moreau attended Isabelle Moreau — new role at Summit Peak Capital"
+    },
+    {
+      "relation": "WORKS_AT",
+      "subject_id": "p-isabelle-moreau",
+      "subject_label": "Person",
+      "object_id": "firm-summit-peak",
+      "object_label": "Firm",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-05-02",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m019",
+      "extracted_at": "2025-05-02T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Isabelle Moreau joins Summit Peak's IR team from Kestrel"
+    }
+  ]
+}

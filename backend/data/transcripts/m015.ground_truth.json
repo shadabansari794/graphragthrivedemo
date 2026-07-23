@@ -1,0 +1,45 @@
+{
+  "meeting_id": "m015",
+  "date": "2025-03-27",
+  "title": "Summit Peak Capital × Kestrel Fund-of-Funds — Quarterly manager update",
+  "participant_ids": [
+    "p-sanjay-gupta",
+    "p-ben-carter"
+  ],
+  "scenario_tags": [
+    "relationship-warmth",
+    "filler"
+  ],
+  "facts": [
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-sanjay-gupta",
+      "subject_label": "Person",
+      "object_id": "m015",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-03-27",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m015",
+      "extracted_at": "2025-03-27T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Sanjay Gupta attended Summit Peak Capital × Kestrel Fund-of-Funds — Quarterly manager update"
+    },
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-ben-carter",
+      "subject_label": "Person",
+      "object_id": "m015",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-03-27",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m015",
+      "extracted_at": "2025-03-27T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Ben Carter attended Summit Peak Capital × Kestrel Fund-of-Funds — Quarterly manager update"
+    }
+  ]
+}

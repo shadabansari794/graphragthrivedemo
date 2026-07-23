@@ -1,0 +1,43 @@
+{
+  "meeting_id": "m041",
+  "date": "2025-08-26",
+  "title": "Marcus Tan — new role at Bright Straits Capital",
+  "participant_ids": [
+    "p-marcus-tan"
+  ],
+  "scenario_tags": [
+    "person-switch"
+  ],
+  "facts": [
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-marcus-tan",
+      "subject_label": "Person",
+      "object_id": "m041",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-08-26",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m041",
+      "extracted_at": "2025-08-26T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Marcus Tan attended Marcus Tan — new role at Bright Straits Capital"
+    },
+    {
+      "relation": "WORKS_AT",
+      "subject_id": "p-marcus-tan",
+      "subject_label": "Person",
+      "object_id": "firm-brightstraits",
+      "object_label": "Firm",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-08-26",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m041",
+      "extracted_at": "2025-08-26T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Marcus Tan departs Arclight IR to lead fundraising at Bright Straits"
+    }
+  ]
+}

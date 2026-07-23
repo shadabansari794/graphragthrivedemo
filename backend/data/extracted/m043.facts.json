@@ -1,0 +1,32 @@
+[
+  {
+    "relation": "WORKS_AT",
+    "subject_id": "p-farah-aziz",
+    "subject_label": "Person",
+    "object_id": "firm-goldreef",
+    "object_label": "Firm",
+    "stage": null,
+    "appetite": null,
+    "valid_from": "2025-09-16",
+    "valid_to": null,
+    "extracted_from_meeting_id": "m043",
+    "extracted_at": "2025-09-16T00:00:00",
+    "confidence": 0.99,
+    "source_quote": "Farah Aziz (Gold Reef Investment Authority)"
+  },
+  {
+    "relation": "WORKS_AT",
+    "subject_id": "p-helen-zhou",
+    "subject_label": "Person",
+    "object_id": "firm-arclight",
+    "object_label": "Firm",
+    "stage": null,
+    "appetite": null,
+    "valid_from": "2025-09-16",
+    "valid_to": null,
+    "extracted_from_meeting_id": "m043",
+    "extracted_at": "2025-09-16T00:00:00",
+    "confidence": 0.99,
+    "source_quote": "Helen Zhou (Arclight Asia)"
+  }
+]

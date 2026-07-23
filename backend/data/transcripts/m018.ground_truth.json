@@ -1,0 +1,59 @@
+{
+  "meeting_id": "m018",
+  "date": "2025-04-22",
+  "title": "Terra Firma Infrastructure × Tancred Sovereign Wealth — new mandate discussion",
+  "participant_ids": [
+    "p-yusuf-idris",
+    "p-sophia-reyes"
+  ],
+  "scenario_tags": [
+    "appetite-change"
+  ],
+  "facts": [
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-yusuf-idris",
+      "subject_label": "Person",
+      "object_id": "m018",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-04-22",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m018",
+      "extracted_at": "2025-04-22T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Yusuf Idris attended Terra Firma Infrastructure × Tancred Sovereign Wealth — new mandate discussion"
+    },
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-sophia-reyes",
+      "subject_label": "Person",
+      "object_id": "m018",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-04-22",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m018",
+      "extracted_at": "2025-04-22T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Sophia Reyes attended Terra Firma Infrastructure × Tancred Sovereign Wealth — new mandate discussion"
+    },
+    {
+      "relation": "HAS_APPETITE_FOR",
+      "subject_id": "firm-tancred",
+      "subject_label": "Firm",
+      "object_id": "strat-infra-debt",
+      "object_label": "Strategy",
+      "stage": null,
+      "appetite": "high",
+      "valid_from": "2025-04-22",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m018",
+      "extracted_at": "2025-04-22T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Tancred Sovereign Wealth appetite for Infrastructure debt is high — rotating the freed-up China budget into Asia infra debt"
+    }
+  ]
+}

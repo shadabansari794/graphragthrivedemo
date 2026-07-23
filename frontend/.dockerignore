@@ -1,0 +1,12 @@
+node_modules
+.next
+.git
+.env.local
+.env
+# .npmrc points npm's cache at a Windows D: path — invalid inside the Linux container, so exclude it
+.npmrc
+npm-debug.log*
+Dockerfile
+.dockerignore
+PLAN.md
+README.md

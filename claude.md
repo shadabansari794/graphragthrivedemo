@@ -1,0 +1,9 @@
+Project summary to include:
+- Purpose: a portfolio-grade demo of a temporal (bi-temporal) knowledge graph built incrementally from LP/GP fundraising meeting transcripts in private markets, with agentic GraphRAG retrieval and an LP-fund allocation recommendation feature.
+- Monorepo layout: backend/ (Python 3.11, FastAPI, LangGraph, Neo4j, pgvector via Postgres, RAGAS, Langfuse) and frontend/ (Next.js 14 App Router, TypeScript, Tailwind, react-force-graph).
+- Core design principles: every extracted fact-edge is bi-temporal (valid_from/valid_to for world time, plus extracted_from meeting id + date for provenance); new meetings never delete facts — they close validity intervals and open new ones; low-confidence extractions and contradictions go to a human review queue; every answer must cite source meetings with dates; evaluation-driven — a vanilla vector-RAG baseline must be compared against GraphRAG on a temporal QA set.
+- Domain vocabulary: LP (limited partner/allocator), GP (fund manager), commitment stages (considering → soft-circled → committed → closed), appetite, mandate, re-up, co-invest, secondaries, vintage, DPI.
+- Coding conventions: Python typed with pydantic v2 models everywhere; small modules; pytest for anything non-trivial; no hardcoded API keys (use .env); Anthropic Claude API for all LLM calls.
+- Commands: how to run backend (uvicorn), frontend (npm run dev), Neo4j + Postgres (docker compose), and tests.
+
+Also create the repo skeleton: backend/ and frontend/ empty dirs, a root docker-compose.yml with neo4j:5 and postgres:16 + pgvector, a .env.example, and a root README.md with a one-paragraph description and architecture placeholder. Do not build application code yet.

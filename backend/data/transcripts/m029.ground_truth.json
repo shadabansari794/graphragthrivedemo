@@ -1,0 +1,61 @@
+{
+  "meeting_id": "m029",
+  "date": "2025-06-16",
+  "title": "Kestrel × Vantage — allocation planning",
+  "participant_ids": [
+    "p-michael-brandt",
+    "p-laura-mensah"
+  ],
+  "scenario_tags": [
+    "contradiction",
+    "contradiction-vantage-secondaries",
+    "contradiction-b"
+  ],
+  "facts": [
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-michael-brandt",
+      "subject_label": "Person",
+      "object_id": "m029",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-06-16",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m029",
+      "extracted_at": "2025-06-16T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Michael Brandt attended Kestrel × Vantage — allocation planning"
+    },
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-laura-mensah",
+      "subject_label": "Person",
+      "object_id": "m029",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-06-16",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m029",
+      "extracted_at": "2025-06-16T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Laura Mensah attended Kestrel × Vantage — allocation planning"
+    },
+    {
+      "relation": "HAS_APPETITE_FOR",
+      "subject_id": "firm-vantage-endow",
+      "subject_label": "Firm",
+      "object_id": "strat-secondaries",
+      "object_label": "Strategy",
+      "stage": null,
+      "appetite": "none",
+      "valid_from": "2025-06-16",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m029",
+      "extracted_at": "2025-06-16T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Vantage has ruled out secondaries entirely for this cycle"
+    }
+  ]
+}

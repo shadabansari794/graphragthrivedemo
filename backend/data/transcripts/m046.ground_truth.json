@@ -1,0 +1,76 @@
+{
+  "meeting_id": "m046",
+  "date": "2025-10-14",
+  "title": "Terra Firma Infrastructure × Tancred Sovereign Wealth — Terra Firma Asia Infra Debt II (closed)",
+  "participant_ids": [
+    "p-yusuf-idris",
+    "p-mei-lin",
+    "p-sophia-reyes"
+  ],
+  "scenario_tags": [
+    "commitment-progression",
+    "stage-closed"
+  ],
+  "facts": [
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-yusuf-idris",
+      "subject_label": "Person",
+      "object_id": "m046",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-10-14",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m046",
+      "extracted_at": "2025-10-14T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Yusuf Idris attended Terra Firma Infrastructure × Tancred Sovereign Wealth — Terra Firma Asia Infra Debt II (closed)"
+    },
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-mei-lin",
+      "subject_label": "Person",
+      "object_id": "m046",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-10-14",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m046",
+      "extracted_at": "2025-10-14T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Mei Lin Tan attended Terra Firma Infrastructure × Tancred Sovereign Wealth — Terra Firma Asia Infra Debt II (closed)"
+    },
+    {
+      "relation": "ATTENDED",
+      "subject_id": "p-sophia-reyes",
+      "subject_label": "Person",
+      "object_id": "m046",
+      "object_label": "Meeting",
+      "stage": null,
+      "appetite": null,
+      "valid_from": "2025-10-14",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m046",
+      "extracted_at": "2025-10-14T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Sophia Reyes attended Terra Firma Infrastructure × Tancred Sovereign Wealth — Terra Firma Asia Infra Debt II (closed)"
+    },
+    {
+      "relation": "COMMITTED_TO",
+      "subject_id": "firm-tancred",
+      "subject_label": "Firm",
+      "object_id": "fund-terrafirma-infra-ii",
+      "object_label": "Fund",
+      "stage": "closed",
+      "appetite": null,
+      "valid_from": "2025-10-14",
+      "valid_to": null,
+      "extracted_from_meeting_id": "m046",
+      "extracted_at": "2025-10-14T00:00:00",
+      "confidence": 1.0,
+      "source_quote": "Tancred Sovereign Wealth has closed its commitment to Terra Firma Asia Infra Debt II"
+    }
+  ]
+}
